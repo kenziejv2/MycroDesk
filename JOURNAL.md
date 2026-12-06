@@ -3,7 +3,7 @@ title: "MycroDesk"
 github: "https://github.com/kenziejv2/MycroDesk"
 description: "A custom macro pad featuring an ESP32-S3-WROOM-1 that acts like a native USB-HID controller. Includes a reversible 16-pin USB-C interface, AMS1117-3.3 power regulation, and modular peripheral support. I'm building this because it's pretty cool ngl. \n\nIt's also planned to have an OLED display for a built-in timer, paired with a rotary knob that lets you set the countdown and control your desktop's master volume (+media playback!)."
 created_at: "2026-11-21"
-total_time: "18h 18m"
+total_time: "24h 48m"
 ---
 
 # November 21, 2026: Completed the core schematics & power architechture
@@ -138,3 +138,21 @@ I also learned how to make proper case, so I updated my previous rough case desi
 ![](https://fabricate.hackclub-assets.com/ddff35486d93bcc336d8bfc65715062681bd665eee78d1e923c240ae0cb8b548/image-png/Screenshot%202026-12-05%20200041.png)
 
 **Total time spent: 3h 30m**
+
+# December 6, 2026: Re-design the PCB for compactness
+<!-- fabricate:entry 4917 -->
+
+Looking at the PCB for a while, I think it needs a re-design. So, I took my sweet time to re-design and re-wiring the PCB to make it more compact. 
+
+I also realized that I can add custom images, so I asked my friends and some agreed to add their own OC to my PCB lol :P
+
+I also re-design the case to match the PCB now. :)
+
+![](https://fabricate.hackclub-assets.com/9a567c503a92b4644206b0da4f32b02b670078b1d27d1e08a220b34a22b40c49/image-png/Screenshot%202026-12-06%20233937.png)
+![](https://fabricate.hackclub-assets.com/64fbeb6ed47799059743e99ee26ecbde8a03d2c85abdba05a304ec79a9cfe42b/image-png/Screenshot%202026-12-06%20234006.png)
+![](https://fabricate.hackclub-assets.com/8ea0d3edde58b5e96af9002ef87e6cbd2ebe0328bad2a4a5e72a88d8e6f4d1d1/image-png/Screenshot%202026-12-06%20234020.png)
+![](https://fabricate.hackclub-assets.com/f722a9658d1d4354da63ef9e7b6b06266837adca558ada44b2bb7ad85cf03ba5/image-png/Screenshot%202026-12-06%20234050.png)
+![](https://fabricate.hackclub-assets.com/5e3a59f8c60c5dabd1bcb26eb77c9d4062f91d6e4b52005bc3f2a2ee71503e56/image-png/Screenshot%202026-12-06%20234512.png)
+![](https://fabricate.hackclub-assets.com/ae4d29017cf0442913185c4da550b13fdb146f4b7172710008a0794a652d91c8/image-png/Screenshot%202026-12-06%20234705.png)
+
+**Total time spent: 6h 30m**
