@@ -3,7 +3,7 @@ title: "MycroDesk"
 github: "https://github.com/kenziejv2/MycroDesk"
 description: "A custom macro pad featuring an ESP32-S3-WROOM-1 that acts like a native USB-HID controller. Includes a reversible 16-pin USB-C interface, AMS1117-3.3 power regulation, and modular peripheral support. I'm building this because it's pretty cool ngl. \n\nIt's also planned to have an OLED display for a built-in timer, paired with a rotary knob that lets you set the countdown and control your desktop's master volume (+media playback!)."
 created_at: "2026-11-21"
-total_time: "24h 48m"
+total_time: "26h 18m"
 ---
 
 # November 21, 2026: Completed the core schematics & power architechture
@@ -156,3 +156,18 @@ I also re-design the case to match the PCB now. :)
 ![](https://fabricate.hackclub-assets.com/ae4d29017cf0442913185c4da550b13fdb146f4b7172710008a0794a652d91c8/image-png/Screenshot%202026-12-06%20234705.png)
 
 **Total time spent: 6h 30m**
+
+# December 7, 2026: Fixed the buttons placement
+<!-- fabricate:entry 5037 -->
+
+I just realized that each gap between 2 center of the switches are pretty small that two keycaps will collides. 
+
+So, I made the PCB a little wider to fit the buttons and aiming atleast >18mm gap between two center of the switches :)
+
+I also added a custom 3D model of a keycap just to make sure it fits perfectly. Sooo, I need to re-design the case again.
+
+![](https://fabricate.hackclub-assets.com/c7ed8ca1054786303ef84885ee2cc68eda218a22e81606b1070bf323962c31ba/image-png/Screenshot%202026-12-07%20161638.png)
+![](https://fabricate.hackclub-assets.com/ad826f19751371dda18a4c0c1bd2585cb34721156b56db4ffe47dc4da506fa54/image-png/Screenshot%202026-12-07%20161932.png)
+![](https://fabricate.hackclub-assets.com/aacb8a8cd08c5900d7b17bc3e733fe3034bc6a1c4f1576d63de93bdbf592dda4/image-png/Screenshot%202026-12-07%20162046.png)
+
+**Total time spent: 1h 30m**
